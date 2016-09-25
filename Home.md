@@ -1,0 +1,2 @@
+Welcome to the SEAMOLEC_UDJ_v2 wiki!
+SEAMOLEC UDJ merupakan aplikasi android client untuk latihan ujian. aplikasi ini ditujukan bagi sekolah-sekolah yang tidak memiliki koneksi internet. adapun konten diakses dari perangkat raspy yang dikoneksikan secara localhost keaplikasi ini.
